@@ -1,19 +1,28 @@
-# Python environment
+
+# Python environments
 .venv/
 venv/
+env/
 
 # Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Mac system files
 .DS_Store
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
 # Environment variables and secrets
 .env
+.env.*
 
 # Raw downloaded datasets
 data/raw/*
